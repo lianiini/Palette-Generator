@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+    <script src="script.js" defer></script>
+    <title>Palette Generator</title>
+</head>
+<body>
+    <div class="full-screen">
+        <!-- left pane -->
+        <div class="left">
+            <div class="main-container">
+                <div class="header">
+                    <img src="" alt="">
+                    <span>Palette Generator</span>
+                </div>
+                <div class="buttons">
+                    <div class="base-color">
+                        <div class="color-picker"><i class="fi fi-sr-eye-dropper-half"></i></div>
+                        <span>Base Color</span>
+                    </div>
+                    <div class="button-pane">
+                        <div class="select-container">
+                            <select name="color-scheme" id="color-scheme">
+                                <option value="" disabled selected>Select a color scheme</option>
+                                <option value="monochromatic">Monochromatic</option>
+                                <option value="analogous">Analogous</option>
+                                <option value="complementary">Complementary</option>
+                                <option value="split-complementary">Split Complementary</option>
+                                <option value="triadic">Triadic</option>
+                                <option value="tetradic">Tetradic</option>
+                                <option value="square">Square</option>
+                            </select>
+                            <i class="fi fi-sr-angle-small-down"></i>
+                        </div>
+                        <button class="export">
+                            <div class="svg-wrapper-1">
+                                <div class="svg-wrapper">
+                                    <i class="fi fi-sr-select icon"></i>
+                                </div>
+                            </div>
+                            <span>Generate</span>
+                        </button>
+                        <button class="export">
+                            <div class="svg-wrapper-1">
+                                <div class="svg-wrapper">
+                                    <i class="fi fi-sr-file-export icon"></i>
+                                </div>
+                            </div>
+                            <span>Export</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="colors-pane">
+                    <div>ah</div>
+                </div>
+                <div class="code-pane">
+                    <h3>CSS Variables</h3>
+                    <button class="copy-button" onclick="copyCode()">
+                        <i class="fi fi-sr-clone"></i>
+                    </button>
+                    <div class="embed-code">
+                        <pre><code class="language-css" id="embedSnippet">
+/* variables */
+:root {
+    --primary: #C72C3B;
+    --secondary: #8CA48A;
+    --background: #F5EEDF;
+    --white: #FFFFFF;
+    --black: #000000;
+    --text: #1C2B48;
+    --border: #D5D5D5;
+}
+                        </code></pre>
+                    </div>
+                </div>
+                <div>
+                    <span>lianiini</span>
+                </div>
+            </div>
+        </div>
+        <!-- right pane -->
+        <div class="right">
+            <!-- ads here -->
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,206 @@
+:root {
+    --offwhite: #f7f2ef;
+    --beige: #bfbbaf;
+    --cream: #e1ddd2;
+    --darkslate: #555a54;
+    --darkgray: #262626;
+}
+@font-face {
+    font-family: 'Pixelscript';
+    src: url('./assets/PFPixelscriptPro.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    background-color: var(--offwhite);
+    background-image: radial-gradient(#8b8b8b 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: "Space Mono", monospace;
+    color: var(--darkgray);
+}
+i {
+    color: var(--darkgray);
+    font-size: 1.5rem;
+}
+.full-screen {
+    display: flex;
+    width: 100%;
+}
+.left {
+    flex: 0 0 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 7vh 0;
+}
+.main-container {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+    background: var(--cream);
+    border: 3px solid var(--darkslate);
+    border-radius: 3rem;
+}
+.header{
+    width: 100%;
+    height: auto;
+    font-family: 'Pixelscript';
+    font-size: 3rem;
+    border-bottom: 3px solid var(--darkslate);
+}
+.buttons {
+    width: 100%;
+    height: auto;
+    border-bottom: 3px solid var(--darkslate);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.base-color {
+    width: 33%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-right: 3px solid var(--darkslate);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.color-picker {
+    width: 7vw;
+    height: 7vh;
+    background: #e5aab9;
+    margin: 2%;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1%;
+}
+.button-pane {
+    width: 67%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 1vw;
+}
+.select-container {
+    width: 20vw;
+    position: relative;
+}
+.select-container select {
+    width: 100%;
+    padding: 12px 36px 12px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    background: var(--beige);
+    border: 3px solid var(--darkslate);
+    color: var(--darkgray);
+    border-radius: 1rem;
+    appearance: none;
+    cursor: pointer;
+    outline: none;
+}
+.select-container select:focus {
+    border-color: var(--darkslate);
+}
+.select-container i {
+    position: absolute;
+    right: 12px;
+    top: 55%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--darkgray);
+    pointer-events: none;
+}
+.export {
+    font-size: 1rem;
+    font-family: inherit;
+    background: var(--beige);
+    border: 3px solid var(--darkslate);
+    color: var(--darkgray);
+    font-weight: 500;
+    padding-left: 0.9em;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 15px;
+    justify-content: center;
+}
+.export span {
+    display: block;
+    margin-left: 0.3em;
+    transition: all 0.3s ease-in-out;
+}
+/* icon */
+.export .icon {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--darkgray);
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+.export:hover .svg-wrapper {
+    transform: scale(1.1);
+    transition: 0.5s linear;
+}
+.export:hover .icon {
+    transform: translateX(1.2em) scale(1);
+    color: var(--darkgray);
+}
+.export:hover span {
+    opacity: 0;
+    transition: 0.5s linear;
+}
+/* click */
+.export:active {
+    transform: scale(0.85);
+}
+.colors-pane {
+    display: flex;
+    border-bottom: 3px solid var(--darkslate);
+    height: 40vh;
+    width: 100%;
+}
+.colors {
+    display: flex;
+    flex-direction: row-reverse;
+}
+.code-pane {
+    margin: 2%;
+    width: 96%;
+    position: relative;
+}
+.embed-code {
+    box-sizing: border-box;
+}
+.embed-code pre[class*="language-"] {
+    padding: 0.2vh 1vw;
+    max-height: 20vh;
+    width: 100%;
+    box-sizing: border-box;
+    background: #ececec !important;
+    border: 1px solid var(--beige);
+    border-radius: 8px;
+    font-family: "Space Mono", monospace;
+    font-size: 0.875rem;
+    line-height: 1.7;
+    overflow-x: auto;
+    text-shadow: none !important;
+}
+.embed-code code[class*="language-"] {
+    font-family: "Space Mono", monospace;
+    font-size: inherit;
+    text-shadow: none !important;
+}
+.copy-button {
+    position: sticky;
+    top: 10%;
+    background-color: transparent;
+    border: none;
+}
+.right {
+    flex: 0 0 30%;
+}
